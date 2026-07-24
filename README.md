@@ -4,7 +4,7 @@
 
 # hey, i'm tsundoku
 
-Im currently spending most of my time building **[tsundoku](https://github.com/tsundoku-white/tsundoku)**, a Vulkan-based game engine in C++23, and tinkering with my NixOS desktop config.
+Im currently spending most of my time building **[tsundoku](https://github.com/tsundoku-white/quartz)**, a Vulkan-based game engine in C++26. 
 i have been coding for about 3 years.
 
 tools & languages
