@@ -4,6 +4,7 @@ I have been programing for about 3 years no i predominantly use c++26 or c99, im
 im trying to specialize in Graphic Programing.
 
 When programing is commonly use Data Orended Design and focus on performance.
+I mainly use Vulkan 1.4, Forward+ rendering, Mali-Threading. 
 
 ## languages
 <p>
