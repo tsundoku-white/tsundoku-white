@@ -1,18 +1,15 @@
-<!-- ─────────────────────────────────────────────────────────── -->
-<!--                      ABOUT ME                             -->
-<!-- ─────────────────────────────────────────────────────────── -->
+HI i'm tsundoku
 
-# hey, i'm tsundoku
+I have been programing for about 3 years no i predominantly use c++26 or c99, im currently focusing gin mt vulkan renderer/Engine
+im trying to specialize in Graphic Programing.
 
-Im currently spending most of my time building **[tsundoku](https://github.com/tsundoku-white/quartz)**, a Vulkan-based game engine in C++26. 
-i have been coding for about 3 years.
+When programing is commonly use Data Orended Design and focus on performance.
 
-tools & languages
+## languages
 <p>
   <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" />
   <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" />
   <img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" />
-  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" />
   <img src="https://skillicons.dev/icons?i=lua" alt="Lua" title="Lua" />
 </p>
 <br>
