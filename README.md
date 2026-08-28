@@ -11,5 +11,8 @@ When programing is commonly use Data Orended Design and focus on performance.
   <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" />
   <img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" />
   <img src="https://skillicons.dev/icons?i=lua" alt="Lua" title="Lua" />
+  <img src="https://skillicons.dev/icons?i=lua" alt="cs" title="cs" />
+  <img src="https://skillicons.dev/icons?i=lua" alt="cmake" title="cmake" />
+  <img src="https://skillicons.dev/icons?i=lua" alt="py" title="py" />
 </p>
 <br>
